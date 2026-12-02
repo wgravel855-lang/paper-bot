@@ -56,3 +56,5 @@
 2026-11-30 11:42 [tuned] equity $992.61; open: none
 2026-12-01 02:15 [tuned] equity $992.61; open: none
 2026-12-01 19:31 [tuned] equity $992.61; open: none
+2026-12-02 16:13 [rug-check] skipped RITUAL-USD: only 148 bars of history (<200)
+2026-12-02 16:13 [tuned] equity $992.61; open: none
