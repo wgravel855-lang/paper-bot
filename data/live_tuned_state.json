@@ -5,9 +5,9 @@
    "qty": 2.374799036488933,
    "entry": 42.33228999999999,
    "cost": 101.1338655933963,
-   "stop": 38.39373345998264,
+   "stop": 38.44270045380203,
    "high": 42.33228999999999,
-   "bars_held": 5,
+   "bars_held": 6,
    "t": 1797403014.1851053,
    "reason": "BUY: close 42.367 broke 10-bar high 40.938; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $992.61 equity = $9.93, stop 9.9% below entry"
   }
