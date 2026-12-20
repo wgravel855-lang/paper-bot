@@ -1,102 +1,102 @@
 {
- "trained_at": "2026-12-13 18:34 UTC",
- "threshold": 0.33465820814845454,
+ "trained_at": "2026-12-20 09:52 UTC",
+ "threshold": 0.3407978270654434,
  "target": "price more than 1.5% higher 24 hours later",
- "train_rows": 296601,
- "coins": 34,
+ "train_rows": 287806,
+ "coins": 33,
  "unseen_days": 90,
- "unseen_auc": 0.5877107969405935,
- "unseen_base_rate": 0.3024294539989982,
- "unseen_hit_rate_approved": 0.36317768104471704,
- "auc_avg_all_periods": 0.5608039993183356,
+ "unseen_auc": 0.6001441233324116,
+ "unseen_base_rate": 0.2927970467032967,
+ "unseen_hit_rate_approved": 0.357333070322517,
+ "auc_avg_all_periods": 0.5662505426455047,
  "periods": 12,
  "trading_unseen_ml": {
-  "return": 0.19741727690774424,
-  "max_dd": 0.08970857197879634,
-  "trades": 17,
-  "win_rate": 0.29411764705882354
+  "return": -0.03285817319959561,
+  "max_dd": 0.06683114988900307,
+  "trades": 16,
+  "win_rate": 0.3125
  },
  "trading_unseen_fixed": {
-  "return": 0.15878089795854122,
-  "max_dd": 0.108370442366027,
-  "trades": 21,
-  "win_rate": 0.23809523809523808
+  "return": -0.052613286524456515,
+  "max_dd": 0.08124499310366307,
+  "trades": 18,
+  "win_rate": 0.2222222222222222
  },
  "importances": [
   {
    "feature": "atr_pct",
    "name": "Volatility",
-   "importance": 0.06012981024457731
+   "importance": 0.06468063821894487
   },
   {
    "feature": "ret_72",
    "name": "3-day momentum",
-   "importance": 0.01079124679561927
-  },
-  {
-   "feature": "ret_168",
-   "name": "1-week momentum",
-   "importance": 0.008926570898685057
+   "importance": 0.01423677749209662
   },
   {
    "feature": "drawdown_30d",
    "name": "Drop from 30-day high",
-   "importance": 0.008446291199732503
+   "importance": 0.012679786513665933
   },
   {
    "feature": "btc_ret_24",
    "name": "Bitcoin 1-day momentum",
-   "importance": 0.0064509031423364655
-  },
-  {
-   "feature": "btc_trend",
-   "name": "Bitcoin trend",
-   "importance": 0.005430017640546181
-  },
-  {
-   "feature": "vol_ratio",
-   "name": "Volume surge (last 6h)",
-   "importance": 0.00258168083484848
-  },
-  {
-   "feature": "dist_ema24",
-   "name": "Distance from 1-day average",
-   "importance": 0.0020202354287545874
+   "importance": 0.007794698738970614
   },
   {
    "feature": "trend_24_96",
    "name": "Trend strength (1-day vs 4-day average)",
-   "importance": 0.0017761372409747696
+   "importance": 0.005922296800152512
   },
   {
-   "feature": "ret_1",
-   "name": "Last-hour return",
-   "importance": 0.0015588754796651931
+   "feature": "ret_168",
+   "name": "1-week momentum",
+   "importance": 0.00529343895848607
+  },
+  {
+   "feature": "btc_trend",
+   "name": "Bitcoin trend",
+   "importance": 0.003994602509166463
+  },
+  {
+   "feature": "vol_ratio",
+   "name": "Volume surge (last 6h)",
+   "importance": 0.001583174670994077
   },
   {
    "feature": "ret_6",
    "name": "6-hour momentum",
-   "importance": 0.001495482751050418
+   "importance": 0.0013591931039268479
   },
   {
-   "feature": "ret_24",
-   "name": "1-day momentum",
-   "importance": -0.000254104756288361
-  },
-  {
-   "feature": "breakout_dist",
-   "name": "Distance from 5-day high",
-   "importance": -0.0005302117047052043
-  },
-  {
-   "feature": "hour",
-   "name": "Time of day",
-   "importance": -0.0009926215427252434
+   "feature": "dist_ema24",
+   "name": "Distance from 1-day average",
+   "importance": 0.0008846715913684392
   },
   {
    "feature": "rsi_14",
    "name": "RSI (overbought/oversold)",
-   "importance": -0.0010323551923491214
+   "importance": 0.00039441528710252677
+  },
+  {
+   "feature": "ret_1",
+   "name": "Last-hour return",
+   "importance": 0.00016577834893871657
+  },
+  {
+   "feature": "hour",
+   "name": "Time of day",
+   "importance": -0.0009393213371409933
+  },
+  {
+   "feature": "ret_24",
+   "name": "1-day momentum",
+   "importance": -0.001072790081138623
+  },
+  {
+   "feature": "breakout_dist",
+   "name": "Distance from 5-day high",
+   "importance": -0.0020958053615733516
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
- "trained_at": "2026-12-13 18:33 UTC",
+ "trained_at": "2026-12-20 09:52 UTC",
  "params": {
   "breakout_lookback": 10,
   "stop_atr": 3.0,
   "volume_spike": 1.5
  },
  "last_year": {
-  "return": 0.39584633200728714,
-  "max_dd": 0.12148510610219809,
-  "trades": 119,
-  "win_rate": 0.33613445378151263
+  "return": 0.3103790684838541,
+  "max_dd": 0.11391057957459438,
+  "trades": 118,
+  "win_rate": 0.3559322033898305
  },
- "verdict": "In the walk-forward test this tuning method beat the fixed rules in 6 of 12 periods (average +4.1% vs +1.7% per period)."
+ "verdict": "In the walk-forward test this tuning method beat the fixed rules in 4 of 12 periods (average +2.6% vs +1.7% per period)."
 }
