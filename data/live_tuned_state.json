@@ -1,5 +1,5 @@
 {
- "cash": 767.6013029600433,
+ "cash": 841.5181715842067,
  "positions": {
   "LTC-USD": {
    "qty": 2.374799036488933,
@@ -7,19 +7,9 @@
    "cost": 101.1338655933963,
    "stop": 40.90418927677382,
    "high": 44.387,
-   "bars_held": 18,
+   "bars_held": 19,
    "t": 1797403014.1851053,
    "reason": "BUY: close 42.367 broke 10-bar high 40.938; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $992.61 equity = $9.93, stop 9.9% below entry"
-  },
-  "VVV-USD": {
-   "qty": 2.5556618333815235,
-   "entry": 27.719692,
-   "cost": 71.2672118307561,
-   "stop": 28.41155873738176,
-   "high": 32.71,
-   "bars_held": 10,
-   "t": 1797626309.4329076,
-   "reason": "BUY: close 27.525 broke 10-bar high 26.9231; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $988.79 equity = $9.89, stop 14.1% below entry"
   },
   "STRK-USD": {
    "qty": 1050.5898646789376,
@@ -27,7 +17,7 @@
    "cost": 52.61186828328078,
    "stop": 0.045746599459095455,
    "high": 0.05636,
-   "bars_held": 3,
+   "bars_held": 4,
    "t": 1797773157.8133347,
    "reason": "BUY: close 0.04974 broke 10-bar high 0.04835; uptrend EMA20>50; volume 2.1x avg; size: risk 1% of $997.91 equity = $9.98, stop 19.1% below entry"
   }
