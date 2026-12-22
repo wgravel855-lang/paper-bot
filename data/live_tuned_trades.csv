@@ -5,3 +5,5 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-18 20:38,VVV-USD,BUY,2.5556618,27.719692,0.4251,0.7073%,0.00,987.87,"BUY: close 27.525 broke 10-bar high 26.9231; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $988.79 equity = $9.89, stop 14.1% below entry"
 2026-12-20 13:25,STRK-USD,BUY,1050.5899,0.04977973,0.3138,0.0799%,0.00,997.56,"BUY: close 0.04974 broke 10-bar high 0.04835; uptrend EMA20>50; volume 2.1x avg; size: risk 1% of $997.91 equity = $9.98, stop 19.1% below entry"
 2026-12-21 19:03,VVV-USD,SELL,2.5556618,29.097373,0.4462,-2.4139%,2.65,991.08,SELL: trailing stop hit at 28.4116
+2026-12-22 16:51,LTC-USD,SELL,2.374799,41.716242,0.5944,-1.6657%,-2.66,988.33,SELL: trailing stop hit at 41.0328
+2026-12-22 16:51,STRK-USD,SELL,1050.5899,0.04952043,0.3122,-5.9417%,-0.90,991.70,SELL: trailing stop hit at 0.0467431
