@@ -1,5 +1,26 @@
 {
- "cash": 991.1591978507026,
- "positions": {},
+ "cash": 835.509702140366,
+ "positions": {
+  "HYPE-USD": {
+   "qty": 1.6123155604685477,
+   "entry": 66.12606,
+   "cost": 107.25577194341966,
+   "stop": 62.282573142923304,
+   "high": 66.12606,
+   "bars_held": 0,
+   "t": 1797992872.2607558,
+   "reason": "BUY: close 68.43 broke 20-bar high 68.31; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $991.16 equity = $9.91, stop 9.0% below entry"
+  },
+  "STRK-USD": {
+   "qty": 888.4643403863836,
+   "entry": 0.05414408999999999,
+   "cost": 48.393723766917006,
+   "stop": 0.045569520714384956,
+   "high": 0.05414408999999999,
+   "bars_held": 0,
+   "t": 1797992872.2607558,
+   "reason": "BUY: close 0.05676 broke 20-bar high 0.05636; uptrend EMA20>50; volume 3.5x avg; size: risk 1% of $994.23 equity = $9.94, stop 19.7% below entry"
+  }
+ },
  "last_bar": {}
 }

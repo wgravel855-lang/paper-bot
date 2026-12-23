@@ -7,3 +7,5 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-21 19:03,VVV-USD,SELL,2.5556618,29.097373,0.4462,-2.4139%,2.65,991.08,SELL: trailing stop hit at 28.4116
 2026-12-22 16:51,LTC-USD,SELL,2.374799,41.716242,0.5944,-1.6657%,-2.66,988.33,SELL: trailing stop hit at 41.0328
 2026-12-22 16:51,STRK-USD,SELL,1050.5899,0.04952043,0.3122,-5.9417%,-0.90,991.70,SELL: trailing stop hit at 0.0467431
+2026-12-23 02:27,HYPE-USD,BUY,1.3443361,66.12606,0.5334,-3.3669%,0.00,994.27,"BUY: close 68.43 broke 10-bar high 68.31; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $991.70 equity = $9.92, stop 10.8% below entry"
+2026-12-23 02:27,STRK-USD,BUY,740.41278,0.05414409,0.2405,-4.6087%,0.00,995.97,"BUY: close 0.05676 broke 10-bar high 0.05636; uptrend EMA20>50; volume 3.5x avg; size: risk 1% of $994.27 equity = $9.94, stop 23.7% below entry"
