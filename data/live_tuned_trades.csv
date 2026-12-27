@@ -10,3 +10,4 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-23 02:27,HYPE-USD,BUY,1.3443361,66.12606,0.5334,-3.3669%,0.00,994.27,"BUY: close 68.43 broke 10-bar high 68.31; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $991.70 equity = $9.92, stop 10.8% below entry"
 2026-12-23 02:27,STRK-USD,BUY,740.41278,0.05414409,0.2405,-4.6087%,0.00,995.97,"BUY: close 0.05676 broke 10-bar high 0.05636; uptrend EMA20>50; volume 3.5x avg; size: risk 1% of $994.27 equity = $9.94, stop 23.7% below entry"
 2026-12-24 03:20,VVV-USD,BUY,2.1658625,32.663431,0.4245,0.9873%,0.00,993.24,"BUY: close 32.3441 broke 10-bar high 31.5403; uptrend EMA20>50; volume 2.5x avg; size: risk 1% of $994.36 equity = $9.94, stop 14.2% below entry"
+2026-12-27 01:33,TAO-USD,BUY,0.48299794,184.0839,0.5335,-0.7741%,0.00,1001.36,"BUY: close 185.52 broke 10-bar high 180; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $1,001.20 equity = $10.01, stop 11.2% below entry"

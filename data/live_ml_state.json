@@ -1,15 +1,25 @@
 {
- "cash": 938.8754686685461,
+ "cash": 832.9832956034762,
  "positions": {
   "STRK-USD": {
    "qty": 799.2607422654971,
    "entry": 0.06502495999999999,
    "cost": 52.283729182156556,
-   "stop": 0.057747927896996586,
+   "stop": 0.05825753751073037,
    "high": 0.06667,
-   "bars_held": 6,
+   "bars_held": 7,
    "t": 1798138153.1837134,
    "reason": "BUY: close 0.06601 broke 20-bar high 0.06072; uptrend EMA20>50; volume 2.4x avg; ML approved: 48% chance of +1.5% in 24h (needs 34%); size: risk 1% of $991.16 equity = $9.91, stop 18.8% below entry"
+  },
+  "TAO-USD": {
+   "qty": 0.5718077974696224,
+   "entry": 184.08389999999997,
+   "cost": 105.89217306506991,
+   "stop": 168.24597409791124,
+   "high": 184.08389999999997,
+   "bars_held": 0,
+   "t": 1798335209.4752512,
+   "reason": "BUY: close 185.52 broke 20-bar high 180; uptrend EMA20>50; volume 3.7x avg; ML approved: 45% chance of +1.5% in 24h (needs 34%); size: risk 1% of $987.74 equity = $9.88, stop 9.3% below entry"
   }
  },
  "last_bar": {}
