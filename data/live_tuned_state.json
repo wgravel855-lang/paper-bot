@@ -1,5 +1,5 @@
 {
- "cash": 743.6372287087173,
+ "cash": 812.6740877040374,
  "positions": {
   "HYPE-USD": {
    "qty": 1.3443361313084903,
@@ -7,19 +7,9 @@
    "cost": 89.42902558914754,
    "stop": 66.8526822374798,
    "high": 70.92,
-   "bars_held": 17,
+   "bars_held": 18,
    "t": 1797992872.2607558,
    "reason": "BUY: close 68.43 broke 10-bar high 68.31; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $991.70 equity = $9.92, stop 10.8% below entry"
-  },
-  "VVV-USD": {
-   "qty": 2.1658625081939302,
-   "entry": 32.6634308,
-   "cost": 71.16896715965912,
-   "stop": 31.496112973643246,
-   "high": 34.5274,
-   "bars_held": 13,
-   "t": 1798082448.3281674,
-   "reason": "BUY: close 32.3441 broke 10-bar high 31.5403; uptrend EMA20>50; volume 2.5x avg; size: risk 1% of $994.36 equity = $9.94, stop 14.2% below entry"
   },
   "TAO-USD": {
    "qty": 0.4829979360652474,
@@ -27,7 +17,7 @@
    "cost": 89.44561662541842,
    "stop": 169.0331698108839,
    "high": 189.39,
-   "bars_held": 4,
+   "bars_held": 5,
    "t": 1798335209.4752512,
    "reason": "BUY: close 185.52 broke 10-bar high 180; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $1,001.20 equity = $10.01, stop 11.2% below entry"
   }
