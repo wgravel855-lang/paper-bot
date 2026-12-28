@@ -1,5 +1,5 @@
 {
- "cash": 782.0967409367074,
+ "cash": 689.2838415789046,
  "positions": {
   "HYPE-USD": {
    "qty": 1.6123155604685477,
@@ -7,7 +7,7 @@
    "cost": 107.25577194341966,
    "stop": 67.53056853123316,
    "high": 70.92,
-   "bars_held": 18,
+   "bars_held": 19,
    "t": 1797992872.2607558,
    "reason": "BUY: close 68.43 broke 20-bar high 68.31; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $991.16 equity = $9.91, stop 9.0% below entry"
   },
@@ -15,11 +15,21 @@
    "qty": 0.5797954675770912,
    "entry": 184.08389999999997,
    "cost": 107.37139693915798,
-   "stop": 172.42597484240324,
+   "stop": 173.5449042463976,
    "high": 189.39,
-   "bars_held": 5,
+   "bars_held": 6,
    "t": 1798335209.4752512,
    "reason": "BUY: close 185.52 broke 20-bar high 180; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $1,001.54 equity = $10.02, stop 9.3% below entry"
+  },
+  "VVV-USD": {
+   "qty": 2.5976927013757685,
+   "entry": 35.5158804,
+   "cost": 92.8128993578028,
+   "stop": 31.363481453962056,
+   "high": 35.5158804,
+   "bars_held": 0,
+   "t": 1798484979.7607234,
+   "reason": "BUY: close 35.1873 broke 20-bar high 34.5274; uptrend EMA20>50; volume 2.2x avg; size: risk 1% of $993.31 equity = $9.93, stop 10.9% below entry"
   }
  },
  "last_bar": {}
