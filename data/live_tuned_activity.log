@@ -131,3 +131,5 @@
 2026-12-28 19:09 [tuned] equity $987.54; open: HYPE-USD, TAO-USD, VVV-USD
 2026-12-29 02:28 [tuned] equity $993.09; open: HYPE-USD, TAO-USD, VVV-USD
 2026-12-29 11:07 [tuned] equity $994.68; open: HYPE-USD, TAO-USD, VVV-USD
+2026-12-29 18:53 [rug-check] skipped ZEC-USD: recent candle moved >25% (pump/dump risk)
+2026-12-29 18:53 [tuned] equity $983.23; open: TAO-USD, VVV-USD

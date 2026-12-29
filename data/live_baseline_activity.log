@@ -131,3 +131,5 @@
 2026-12-28 19:09 [baseline] equity $991.90; open: HYPE-USD, TAO-USD, VVV-USD
 2026-12-29 02:28 [baseline] equity $998.02; open: HYPE-USD, VVV-USD
 2026-12-29 11:07 [baseline] equity $999.32; open: HYPE-USD, VVV-USD
+2026-12-29 18:53 [rug-check] skipped ZEC-USD: recent candle moved >25% (pump/dump risk)
+2026-12-29 18:53 [baseline] equity $988.56; open: VVV-USD
