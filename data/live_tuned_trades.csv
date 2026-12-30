@@ -15,3 +15,5 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-28 08:13,VVV-USD,SELL,2.1658625,32.0674,0.4167,-1.8138%,-2.13,991.01,SELL: trailing stop hit at 31.4961
 2026-12-28 19:09,VVV-USD,BUY,2.1547114,35.51588,0.4592,0.9338%,0.00,987.54,"BUY: close 35.1873 broke 10-bar high 33.8096; uptrend EMA20>50; volume 2.2x avg; size: risk 1% of $988.71 equity = $9.89, stop 13.0% below entry"
 2026-12-29 18:53,HYPE-USD,SELL,1.3443361,64.08585,0.5169,4.1387%,-3.79,983.23,SELL: trailing stop hit at 66.8527
+2026-12-30 07:58,TAO-USD,SELL,0.48299794,161.86797,0.4691,5.8852%,-11.73,976.17,SELL: trailing stop hit at 171.99
+2026-12-30 07:58,STRK-USD,BUY,796.35848,0.06403397,0.3060,-0.5529%,0.00,976.15,"BUY: close 0.06439 broke 10-bar high 0.0632; uptrend EMA20>50; volume 2.0x avg; size: risk 1% of $976.17 equity = $9.76, stop 19.0% below entry"

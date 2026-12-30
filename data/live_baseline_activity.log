@@ -134,3 +134,5 @@
 2026-12-29 18:53 [rug-check] skipped ZEC-USD: recent candle moved >25% (pump/dump risk)
 2026-12-29 18:53 [baseline] equity $988.56; open: VVV-USD
 2026-12-30 00:43 [baseline] equity $986.87; open: VVV-USD
+2026-12-30 07:58 [rug-check] skipped ZEC-USD: recent candle moved >25% (pump/dump risk)
+2026-12-30 07:58 [baseline] equity $987.12; open: VVV-USD

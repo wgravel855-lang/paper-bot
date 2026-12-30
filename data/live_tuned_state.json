@@ -1,25 +1,25 @@
 {
- "cash": 821.3244630938344,
+ "cash": 847.7373082370482,
  "positions": {
-  "TAO-USD": {
-   "qty": 0.4829979360652474,
-   "entry": 184.08389999999997,
-   "cost": 89.44561662541842,
-   "stop": 171.9899127746693,
-   "high": 189.39,
-   "bars_held": 10,
-   "t": 1798335209.4752512,
-   "reason": "BUY: close 185.52 broke 10-bar high 180; uptrend EMA20>50; volume 3.7x avg; size: risk 1% of $1,001.20 equity = $10.01, stop 11.2% below entry"
-  },
   "VVV-USD": {
    "qty": 2.154711386444208,
    "entry": 35.5158804,
    "cost": 76.9856307288555,
-   "stop": 33.600583204876536,
+   "stop": 33.88591877755967,
    "high": 38.9425,
-   "bars_held": 4,
+   "bars_held": 5,
    "t": 1798484979.7607234,
    "reason": "BUY: close 35.1873 broke 10-bar high 33.8096; uptrend EMA20>50; volume 2.2x avg; size: risk 1% of $988.71 equity = $9.89, stop 13.0% below entry"
+  },
+  "STRK-USD": {
+   "qty": 796.3584787835146,
+   "entry": 0.06403397,
+   "cost": 51.29995890930722,
+   "stop": 0.052132060442700294,
+   "high": 0.06403397,
+   "bars_held": 0,
+   "t": 1798617506.3886292,
+   "reason": "BUY: close 0.06439 broke 10-bar high 0.0632; uptrend EMA20>50; volume 2.0x avg; size: risk 1% of $976.17 equity = $9.76, stop 19.0% below entry"
   }
  },
  "last_bar": {}
