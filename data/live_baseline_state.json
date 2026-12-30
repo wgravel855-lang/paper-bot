@@ -1,15 +1,25 @@
 {
- "cash": 894.132595535408,
+ "cash": 803.1419579671195,
  "positions": {
   "VVV-USD": {
    "qty": 2.5976927013757685,
    "entry": 35.5158804,
    "cost": 92.8128993578028,
-   "stop": 34.728682314633055,
+   "stop": 34.93549133934865,
    "high": 38.9425,
-   "bars_held": 5,
+   "bars_held": 6,
    "t": 1798484979.7607234,
    "reason": "BUY: close 35.1873 broke 20-bar high 34.5274; uptrend EMA20>50; volume 2.2x avg; size: risk 1% of $993.31 equity = $9.93, stop 10.9% below entry"
+  },
+  "ALGO-USD": {
+   "qty": 757.6521237363509,
+   "entry": 0.11937925999999999,
+   "cost": 90.99063756828843,
+   "stop": 0.10596047959172755,
+   "high": 0.11937925999999999,
+   "bars_held": 0,
+   "t": 1798647147.1704657,
+   "reason": "BUY: close 0.119 broke 20-bar high 0.11637; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $987.94 equity = $9.88, stop 11.0% below entry"
   }
  },
  "last_bar": {}
