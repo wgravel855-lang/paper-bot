@@ -7,7 +7,7 @@
    "cost": 76.9856307288555,
    "stop": 34.13408960721838,
    "high": 38.9425,
-   "bars_held": 6,
+   "bars_held": 7,
    "t": 1798484979.7607234,
    "reason": "BUY: close 35.1873 broke 10-bar high 33.8096; uptrend EMA20>50; volume 2.2x avg; size: risk 1% of $988.71 equity = $9.89, stop 13.0% below entry"
   },
@@ -15,9 +15,9 @@
    "qty": 796.3584787835146,
    "entry": 0.06403397,
    "cost": 51.29995890930722,
-   "stop": 0.05505845238367359,
-   "high": 0.06795,
-   "bars_held": 1,
+   "stop": 0.05983532539918378,
+   "high": 0.07426,
+   "bars_held": 2,
    "t": 1798617506.3886292,
    "reason": "BUY: close 0.06439 broke 10-bar high 0.0632; uptrend EMA20>50; volume 2.0x avg; size: risk 1% of $976.17 equity = $9.76, stop 19.0% below entry"
   },
@@ -25,9 +25,9 @@
    "qty": 625.5609980297257,
    "entry": 0.11937925999999999,
    "cost": 75.127083083828,
-   "stop": 0.10335257551007307,
-   "high": 0.11937925999999999,
-   "bars_held": 0,
+   "stop": 0.10543289877539666,
+   "high": 0.12101,
+   "bars_held": 1,
    "t": 1798647147.1704657,
    "reason": "BUY: close 0.119 broke 10-bar high 0.11637; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $978.84 equity = $9.79, stop 13.1% below entry"
   }
