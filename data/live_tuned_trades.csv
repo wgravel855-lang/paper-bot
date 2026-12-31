@@ -18,3 +18,4 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-30 07:58,TAO-USD,SELL,0.48299794,161.86797,0.4691,5.8852%,-11.73,976.17,SELL: trailing stop hit at 171.99
 2026-12-30 07:58,STRK-USD,BUY,796.35848,0.06403397,0.3060,-0.5529%,0.00,976.15,"BUY: close 0.06439 broke 10-bar high 0.0632; uptrend EMA20>50; volume 2.0x avg; size: risk 1% of $976.17 equity = $9.76, stop 19.0% below entry"
 2026-12-30 16:12,ALGO-USD,BUY,625.561,0.11937926,0.4481,0.3187%,0.00,978.16,"BUY: close 0.119 broke 10-bar high 0.11637; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $978.84 equity = $9.79, stop 13.1% below entry"
+2026-12-31 02:47,BTC-USD,BUY,0.0032899442,50965.084,1.0060,2.0342%,0.00,978.82,"BUY: close 49949 broke 10-bar high 49240; uptrend EMA20>50; volume 3.0x avg; size: risk 1% of $983.17 equity = $9.83, stop 6.0% below entry"
