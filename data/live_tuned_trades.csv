@@ -20,3 +20,6 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-30 16:12,ALGO-USD,BUY,625.561,0.11937926,0.4481,0.3187%,0.00,978.16,"BUY: close 0.119 broke 10-bar high 0.11637; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $978.84 equity = $9.79, stop 13.1% below entry"
 2026-12-31 02:47,BTC-USD,BUY,0.0032899442,50965.084,1.0060,2.0342%,0.00,978.82,"BUY: close 49949 broke 10-bar high 49240; uptrend EMA20>50; volume 3.0x avg; size: risk 1% of $983.17 equity = $9.83, stop 6.0% below entry"
 2027-01-01 00:42,VVV-USD,SELL,2.1547114,34.713152,0.4488,-1.6964%,-2.64,972.02,SELL: trailing stop hit at 34.1341
+2027-01-01 23:44,BTC-USD,SELL,0.0032899442,47202.071,0.9318,3.0974%,-14.32,965.52,SELL: trailing stop hit at 48710.8
+2027-01-01 23:44,HYPE-USD,BUY,1.5253667,70.2702,0.6431,-3.9631%,0.00,969.30,"BUY: close 73.17 broke 10-bar high 72.18; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $965.52 equity = $9.66, stop 8.7% below entry"
+2027-01-01 23:44,VVV-USD,BUY,1.6529731,36.524788,0.3622,-6.5769%,0.00,973.19,"BUY: close 39.0961 broke 10-bar high 37.2784; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $969.30 equity = $9.69, stop 15.0% below entry"

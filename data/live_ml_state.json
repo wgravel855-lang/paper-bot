@@ -1,5 +1,5 @@
 {
- "cash": 778.7305709440037,
+ "cash": 578.196629544179,
  "positions": {
   "STRK-USD": {
    "qty": 813.2853327739294,
@@ -7,7 +7,7 @@
    "cost": 59.695686163440385,
    "stop": 0.0706781110831928,
    "high": 0.08546,
-   "bars_held": 6,
+   "bars_held": 7,
    "t": 1798668558.8614395,
    "reason": "BUY: close 0.07066 broke 20-bar high 0.06795; uptrend EMA20>50; volume 2.9x avg; ML approved: 38% chance of +1.5% in 24h (needs 33%); size: risk 1% of $977.61 equity = $9.78, stop 17.0% below entry"
   },
@@ -15,11 +15,31 @@
    "qty": 23.506759776900314,
    "entry": 5.0126076,
    "cost": 118.5371436853192,
-   "stop": 4.681414789159975,
+   "stop": 4.688719483938645,
    "high": 5.0537,
-   "bars_held": 5,
+   "bars_held": 6,
    "t": 1798685279.568716,
    "reason": "BUY: close 4.9123 broke 20-bar high 4.85; uptrend EMA20>50; volume 3.1x avg; ML approved: 33% chance of +1.5% in 24h (needs 33%); size: risk 1% of $976.28 equity = $9.76, stop 8.5% below entry"
+  },
+  "HYPE-USD": {
+   "qty": 1.814119043742437,
+   "entry": 70.27019999999999,
+   "cost": 128.2433790757553,
+   "stop": 67.89518779515609,
+   "high": 70.27019999999999,
+   "bars_held": 0,
+   "t": 1798847073.4524512,
+   "reason": "BUY: close 73.17 broke 20-bar high 72.18; uptrend EMA20>50; volume 1.8x avg; ML approved: 35% chance of +1.5% in 24h (needs 33%); size: risk 1% of $956.91 equity = $9.57, stop 7.2% below entry"
+  },
+  "VVV-USD": {
+   "qty": 1.9674147129481643,
+   "entry": 36.5247883,
+   "cost": 72.29056232406938,
+   "stop": 34.209436134345324,
+   "high": 36.5247883,
+   "bars_held": 0,
+   "t": 1798847073.4524512,
+   "reason": "BUY: close 39.0961 broke 20-bar high 38.9425; uptrend EMA20>50; volume 2.4x avg; ML approved: 43% chance of +1.5% in 24h (needs 33%); size: risk 1% of $961.41 equity = $9.61, stop 12.5% below entry"
   }
  },
  "last_bar": {}
