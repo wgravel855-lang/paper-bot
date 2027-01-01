@@ -1,5 +1,5 @@
 {
- "cash": 691.2717455520601,
+ "cash": 784.7347603187131,
  "positions": {
   "STRK-USD": {
    "qty": 819.5560470108334,
@@ -7,7 +7,7 @@
    "cost": 60.15596077312757,
    "stop": 0.0706781110831928,
    "high": 0.08546,
-   "bars_held": 3,
+   "bars_held": 4,
    "t": 1798668558.8614395,
    "reason": "BUY: close 0.07066 broke 20-bar high 0.06795; uptrend EMA20>50; volume 2.9x avg; size: risk 1% of $985.15 equity = $9.85, stop 17.0% below entry"
   },
@@ -17,19 +17,9 @@
    "cost": 119.45110385201659,
    "stop": 4.646089378518733,
    "high": 5.0537,
-   "bars_held": 2,
+   "bars_held": 3,
    "t": 1798685279.568716,
    "reason": "BUY: close 4.9123 broke 20-bar high 4.85; uptrend EMA20>50; volume 3.1x avg; size: risk 1% of $983.81 equity = $9.84, stop 8.5% below entry"
-  },
-  "AERO-USD": {
-   "qty": 238.66847330557795,
-   "entry": 0.44911866999999994,
-   "cost": 107.83361010574325,
-   "stop": 0.39310451939520213,
-   "high": 0.44911866999999994,
-   "bars_held": 1,
-   "t": 1798715068.6602447,
-   "reason": "BUY: close 0.43459 broke 20-bar high 0.42338; uptrend EMA20>50; volume 2.7x avg; size: risk 1% of $992.06 equity = $9.92, stop 9.6% below entry"
   }
  },
  "last_bar": {}

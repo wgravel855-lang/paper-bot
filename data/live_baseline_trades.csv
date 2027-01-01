@@ -18,3 +18,4 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2026-12-31 02:47,UNI-USD,BUY,23.688005,5.0126076,0.7124,2.0420%,0.00,980.72,"BUY: close 4.9123 broke 20-bar high 4.85; uptrend EMA20>50; volume 3.1x avg; size: risk 1% of $983.81 equity = $9.84, stop 8.5% below entry"
 2026-12-31 11:04,AERO-USD,BUY,238.66847,0.44911867,0.6431,3.3431%,0.00,987.95,"BUY: close 0.43459 broke 20-bar high 0.42338; uptrend EMA20>50; volume 2.7x avg; size: risk 1% of $992.06 equity = $9.92, stop 9.6% below entry"
 2026-12-31 18:50,ALGO-USD,SELL,757.65212,0.11140848,0.5065,-1.5481%,-7.09,961.35,SELL: trailing stop hit at 0.10971
+2027-01-01 00:42,AERO-USD,SELL,238.66847,0.39396564,0.5642,-0.2191%,-14.37,961.50,SELL: trailing stop hit at 0.393105
