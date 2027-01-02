@@ -21,3 +21,5 @@ time,pair,side,qty,price,fee,slippage_pct,pnl,equity,reason
 2027-01-01 00:42,AERO-USD,SELL,238.66847,0.39396564,0.5642,-0.2191%,-14.37,961.50,SELL: trailing stop hit at 0.393105
 2027-01-01 23:44,HYPE-USD,BUY,1.8281063,70.2702,0.7708,-3.9631%,0.00,968.82,"BUY: close 73.17 broke 20-bar high 72.18; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $964.29 equity = $9.64, stop 7.2% below entry"
 2027-01-01 23:44,VVV-USD,BUY,1.982584,36.524788,0.4345,-6.5769%,0.00,973.49,"BUY: close 39.0961 broke 20-bar high 38.9425; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $968.82 equity = $9.69, stop 12.5% below entry"
+2027-01-02 06:30,STRK-USD,SELL,819.55605,0.07751241,0.3812,-9.6696%,2.99,948.47,SELL: trailing stop hit at 0.0706781
+2027-01-02 06:30,UNI-USD,SELL,23.688005,4.5218736,0.6427,2.7240%,-12.98,948.20,SELL: trailing stop hit at 4.68872

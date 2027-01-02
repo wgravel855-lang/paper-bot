@@ -1,33 +1,13 @@
 {
- "cash": 582.6546526878436,
+ "cash": 752.2707400384006,
  "positions": {
-  "STRK-USD": {
-   "qty": 819.5560470108334,
-   "entry": 0.07296288999999999,
-   "cost": 60.15596077312757,
-   "stop": 0.0706781110831928,
-   "high": 0.08546,
-   "bars_held": 7,
-   "t": 1798668558.8614395,
-   "reason": "BUY: close 0.07066 broke 20-bar high 0.06795; uptrend EMA20>50; volume 2.9x avg; size: risk 1% of $985.15 equity = $9.85, stop 17.0% below entry"
-  },
-  "UNI-USD": {
-   "qty": 23.68800458689207,
-   "entry": 5.0126076,
-   "cost": 119.45110385201659,
-   "stop": 4.688719483938645,
-   "high": 5.0537,
-   "bars_held": 6,
-   "t": 1798685279.568716,
-   "reason": "BUY: close 4.9123 broke 20-bar high 4.85; uptrend EMA20>50; volume 3.1x avg; size: risk 1% of $983.81 equity = $9.84, stop 8.5% below entry"
-  },
   "HYPE-USD": {
    "qty": 1.8281063497563217,
    "entry": 70.27019999999999,
    "cost": 129.23216721155853,
    "stop": 67.89518779515609,
    "high": 70.27019999999999,
-   "bars_held": 0,
+   "bars_held": 1,
    "t": 1798847073.4524512,
    "reason": "BUY: close 73.17 broke 20-bar high 72.18; uptrend EMA20>50; volume 1.8x avg; size: risk 1% of $964.29 equity = $9.64, stop 7.2% below entry"
   },
@@ -36,8 +16,8 @@
    "entry": 36.5247883,
    "cost": 72.84794041931092,
    "stop": 34.209436134345324,
-   "high": 36.5247883,
-   "bars_held": 0,
+   "high": 36.7952,
+   "bars_held": 1,
    "t": 1798847073.4524512,
    "reason": "BUY: close 39.0961 broke 20-bar high 38.9425; uptrend EMA20>50; volume 2.4x avg; size: risk 1% of $968.82 equity = $9.69, stop 12.5% below entry"
   }
