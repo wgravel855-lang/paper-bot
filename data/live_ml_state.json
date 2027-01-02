@@ -1,16 +1,5 @@
 {
- "cash": 868.4898257987802,
- "positions": {
-  "VVV-USD": {
-   "qty": 1.9674147129481643,
-   "entry": 36.5247883,
-   "cost": 72.29056232406938,
-   "stop": 34.209436134345324,
-   "high": 36.7952,
-   "bars_held": 2,
-   "t": 1798847073.4524512,
-   "reason": "BUY: close 39.0961 broke 20-bar high 38.9425; uptrend EMA20>50; volume 2.4x avg; ML approved: 43% chance of +1.5% in 24h (needs 33%); size: risk 1% of $961.41 equity = $9.61, stop 12.5% below entry"
-  }
- },
+ "cash": 933.763380122029,
+ "positions": {},
  "last_bar": {}
 }
